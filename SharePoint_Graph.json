@@ -1,0 +1,18 @@
+{
+    "tenant_id": "<TENANT_ID>",
+    "client_id": "<CLIENT_ID>",
+    "authority": "https://login.microsoftonline.com/<TENANT_ID>",
+    "scopes": ["https://graph.microsoft.com/.default"],
+    "graph_endpoint": "https://graph.microsoft.com/v1.0",
+    "service_principal": "SP_JRA_SHAREPOINTJIRAEXTRACTIONVSCODE_NP",
+    "auth_mode": "workload_identity_federation",
+    "certificate": {
+        "thumbprint": "<CERTIFICATE_THUMBPRINT>",
+        "private_key_path": "<PATH_TO_PRIVATE_KEY_PEM>"
+    },
+    "sharepoint": {
+        "default_site_hostname": "<TENANT>.sharepoint.com",
+        "search_keyword": "FSRT",
+        "max_results": 200
+    }
+}
